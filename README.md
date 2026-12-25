@@ -1,5 +1,9 @@
 # SmartSip – Digital Marketing Campaign Development
 
+![SmartSip Logo](logo.svg)
+
+[Open the Campaign Dashboard](dashboard.html) · [View Dashboard Source](dashboard.html)
+
 **Adobe Digital Marketing Skill Development Project**  
 **Student:** Bharat Malgani | **Roll No.:** 926513  
 **Programme:** PGDM 2026–2028 | **Institute:** GNIOT Institute of Management Studies
