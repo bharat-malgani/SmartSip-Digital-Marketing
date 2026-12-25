@@ -2,6 +2,12 @@
 
 ![SmartSip Logo](logo.svg)
 
+## Campaign Dashboard Preview
+
+![SmartSip Campaign Dashboard](dashboard-preview.svg)
+
+[Open interactive dashboard](dashboard.html)
+
 [Open the Campaign Dashboard](dashboard.html) · [View Dashboard Source](dashboard.html)
 
 **Adobe Digital Marketing Skill Development Project**  
